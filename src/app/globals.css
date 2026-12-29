@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Brand colours: edit these for each client */
+@theme {
+  --color-primary: #242C75;
+  --color-secondary: #D2276E;
+  --color-accent-1: #EE7427;
+  --color-accent-2: #E1D336;
+  --color-accent-3: #61B896;
+  --color-accent-4: #2F8CC0;
+  --color-background: #FFFFFF;
+  --color-foreground: #1F2233;
+}
+
+@theme inline {
+  --font-sans: var(--font-body), system-ui, sans-serif;
+  --font-heading: var(--font-display), system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1, h2, h3, h4 {
+    @apply font-heading text-primary;
+  }
+}
