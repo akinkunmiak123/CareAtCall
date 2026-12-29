@@ -15,14 +15,54 @@ export const site = {
     { label: 'Contact', href: '/contact' },
   ],
   services: [
-    { title: 'Domiciliary Care', slug: 'domiciliary-care' },
-    { title: 'Live-in Care', slug: 'live-in-care' },
-    { title: 'Respite Care', slug: 'respite-care' },
-    { title: 'Companionship Care', slug: 'companionship-care' },
-    { title: 'Elderly Care', slug: 'elderly-care' },
-    { title: 'Dementia Care', slug: 'dementia-care' },
-    { title: 'Palliative Care', slug: 'palliative-care' }, // confirm with client
-    { title: 'Hospital Discharge Support', slug: 'hospital-discharge' },
-    { title: "Parkinson's Support", slug: 'parkinsons-support' },
+    {
+      title: 'Domiciliary Care',
+      slug: 'domiciliary-care',
+      summary:
+        'Support with personal care, medication, meals, mobility and daily routines.',
+    },
+    {
+      title: 'Live-in Care',
+      slug: 'live-in-care',
+      summary: 'Continuous support for people who want to remain at home.',
+    },
+    {
+      title: 'Respite Care',
+      slug: 'respite-care',
+      summary: 'Temporary care that gives family carers a break.',
+    },
+    {
+      title: 'Companionship Care',
+      slug: 'companionship-care',
+      summary:
+        'Social visits, conversations, outings and help with daily activities.',
+    },
+    {
+      title: 'Elderly Care',
+      slug: 'elderly-care',
+      summary: 'Personalised support for older people.',
+    },
+    {
+      title: 'Dementia Care',
+      slug: 'dementia-care',
+      summary:
+        'Safe, patient and consistent support for people living with dementia.',
+    },
+    {
+      title: 'Palliative Care',
+      slug: 'palliative-care',
+      summary: 'Sensitive end-of-life support for clients and their families.',
+    }, // confirm with client
+    {
+      title: 'Hospital Discharge Support',
+      slug: 'hospital-discharge',
+      summary: 'Short-term help after returning home from hospital.',
+    },
+    {
+      title: "Parkinson's Support",
+      slug: 'parkinsons-support',
+      summary:
+        "Support shaped around the daily needs of people with Parkinson's.",
+    },
   ],
 }
